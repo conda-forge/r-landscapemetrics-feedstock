@@ -3,7 +3,7 @@
 
 package:
   name: r-landscapemetrics
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b28e3e3782e780cf8bb63dcceeaf5b5cee22ed0409513bfb49db782e59e3a76d
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
